@@ -276,6 +276,10 @@ the tag in a comment. The `R-CMD-check` workflow must call `r-cmd-check.yml`,
 because a hand-rolled one does not count as the pre-submission check. This
 package calls `r-cmd-check.yml@v1` and `coverage.yml@v1`; `pkgdown.yaml` is
 a standalone r-lib workflow.
+`cran-release.yaml` (`cran-release.yml`) tags each CRAN submission when
+`CRAN-SUBMISSION` is committed and opens the `.9000` bump; `cran-checks.yaml`
+runs `cran-checks.yml` and `cran-accepted.yml` daily. Both write, so both are
+pinned to a commit (v1.56.0).
 
 Small edits get a small run. The shared workflows look at the files a pull
 request changes, compared with its merge base:
