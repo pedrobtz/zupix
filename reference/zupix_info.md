@@ -30,5 +30,5 @@ info$vendored[c("name", "version")]
 #> 3       libwebp                        1.6.0
 #> 4           qoi                      ffb2d2c
 info$zlib
-#> [1] "1.3"
+#> [1] "1.3.1"
 ```
